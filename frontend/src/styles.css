@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+   box-sizing: border-box;
+  }
+
+  body {
+    @apply bg-gray-50 text-gray-900 font-sans antialiased;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white rounded-xl shadow-md border border-gray-200 p-6;
+  }
+
+  .stat-card {
+    @apply bg-gray-50 border border-gray-200 rounded-lg px-4 py-3 text-center transition-all duration-200;
+  }
+
+  .stat-card:hover {
+    @apply bg-blue-50 border-blue-200;
+  }
+
+  .search-input {
+    @apply w-full bg-white border border-gray-300 rounded-lg px-4 py-3 text-gray-900 placeholder-gray-400 text-base outline-none transition-all duration-200;
+  }
+
+  .search-input:focus {
+    @apply border-blue-500 ring-2 ring-blue-500/20;
+  }
+
+  .search-btn {
+    @apply px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-all duration-200 flex items-center gap-2 whitespace-nowrap;
+  }
+
+  .search-btn:hover:not(:disabled) {
+    @apply bg-blue-700;
+  }
+
+  .search-btn:disabled {
+    @apply opacity-60 cursor-not-allowed;
+  }
+
+  .profile-btn {
+    @apply flex items-center justify-center gap-2 w-full py-3 rounded-lg font-medium text-sm transition-all duration-200 bg-blue-50 text-blue-600 hover:bg-blue-100 border border-blue-200;
+  }
+}
